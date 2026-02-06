@@ -1,0 +1,5 @@
+{
+  "name": "Indonesian Travel Itinerary - edit location",
+  "description": "A fully responsive Progressive Web App (PWA) that details a 30-day travel itinerary for Indonesia. It features offline support, live weather updates, and an interactive, multi-panel layout to explore different stages of the journey.",
+  "requestFramePermissions": []
+}

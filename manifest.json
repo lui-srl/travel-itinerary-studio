@@ -1,0 +1,21 @@
+
+{
+  "short_name": "Indo Itinerary",
+  "name": "Indonesian Travel Itinerary 2025",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192?image=1015",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/512/512?image=1015",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#14B8A6",
+  "background_color": "#F5F5F4"
+}
